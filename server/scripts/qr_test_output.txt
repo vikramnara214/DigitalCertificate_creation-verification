@@ -1,0 +1,6 @@
+﻿Warning: pyzbar initialization failed: Could not find module 'C:\Users\Nara Vikram\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyzbar\libzbar-64.dll' (or one of its dependencies). Try using the full path with constructor syntax.. Falling back to OpenCV only.
+Regenerating certs...
+Found 2 certificates. Generating PDFs...
+Generated: C:\Users\Nara Vikram\OneDrive\Documents\24B11AI290\Projects_capstone\MERN\certificate_verification\server\output\ReactJs\Nara Vikram.pdf
+Generated: C:\Users\Nara Vikram\OneDrive\Documents\24B11AI290\Projects_capstone\MERN\certificate_verification\server\output\HTML\Nara Vikram.pdf
+

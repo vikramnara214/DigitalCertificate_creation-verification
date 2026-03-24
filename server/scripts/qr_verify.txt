@@ -1,0 +1,21 @@
+﻿
+for successfully 
+completing the course
+=== QR DATA (method: 
+OpenCV Multi (Scale 1.0, 
+raw)) ===
+    "issuedTo": "vikram 
+nara",
+    "course": "HTML 5 101",
+    "completedOn": 
+"2026-01-26T14:55:27Z"
+    "created": 
+"2026-01-29T09:47:19Z",
+    "jws": "eyJhbGciOiJFZER
+TQSIsImI2NCI6ZmFsc2UsImNyaX
+QiOlsiYjY0Il19..ewxca3PLRrD
+_NXN3RDRasSpbl4JvY1ejl_n_us
+xdYmu2_Cn980Kbm6BcdEnmeYQ1o
+GmUhIQTUYrhEtqOVaEpAg"
+
+

@@ -1,0 +1,37 @@
+﻿Warning: pyzbar initialization failed: Could not find module 'C:\Users\Nara Vikram\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyzbar\libzbar-64.dll' (or one of its dependencies). Try using the full path with constructor syntax.. Falling back to OpenCV only.
+
+=== PAGE 1 TEXT ===
+vikram nara
+HTML 5 101
+The certificate is awarded to
+for successfully completing the course
+on January 26, 2026
+Issued on: Thursday, January 29, 2026
+To verify, scan the QR code at https://verify.onwingspan.com
+
+
+=== QR DATA (method: OpenCV Multi (Scale 1.0, raw)) ===
+{
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    "https://verify.onwingspan.com/certificate-context.json"
+  ],
+  "type": [
+    "VerifiableCredential"
+  ],
+  "issuanceDate": "2021-08-27T10:57:57.237Z",
+  "credentialSubject": {
+    "type": "Person",
+    "issuedTo": "vikram nara",
+    "course": "HTML 5 101",
+    "completedOn": "2026-01-26T14:55:27Z"
+  },
+  "issuer": "did:web:sunbirdrc.dev/vc/skill",
+  "proof": {
+    "type": "Ed25519Signature2018",
+    "created": "2026-01-29T09:47:19Z",
+    "verificationMethod": "did:india",
+    "proofPurpose": "assertionMethod",
+    "jws": "eyJhbGciOiJFZERTQSIsImI2NCI6ZmFsc2UsImNyaXQiOlsiYjY0Il19..ewxca3PLRrD_NXN3RDRasSpbl4JvY1ejl_n_usxdYmu2_Cn980Kbm6BcdEnmeYQ1oGmUhIQTUYrhEtqOVaEpAg"
+  }
+}
